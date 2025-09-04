@@ -1,0 +1,33 @@
+h1 {
+    font-size: 60px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 45px;
+}
+
+p {
+    font-size: 30px;
+}
+
+.logo {
+    width: 116px;
+    height: 125px;
+}
+
+
+.main {
+    width: 638px;
+    height: 397px;
+    float: right;
+    margin-top: 40px;
+}
+
+nav {
+    background-color: #1C46A5;
+    height: 62px;
+}
+nav a:hover {
+    background-color: #fff
+}
