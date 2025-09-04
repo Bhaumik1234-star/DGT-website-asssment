@@ -29,5 +29,26 @@ nav {
     height: 62px;
 }
 nav a:hover {
-    background-color: #fff
+    background-color: #fff;
+    color: black;
+}
+
+nav a {
+    color: #fff;
+    font-size: 32px;
+    margin-left: 13%;
+    height: 53px;
+    margin-bottom: 20%;
+}
+
+footer{
+        color: #fff;
+        background-color: #1C46A5;
+        text-align: center;
+        height: 62px;
+        font-size: 32px;
+}
+
+.ex {
+    background-color: #D9D9D9;
 }
