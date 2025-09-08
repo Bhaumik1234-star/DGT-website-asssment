@@ -31,10 +31,12 @@ p {
 nav {
     background-color: #1C46A5;
     height: 62px;
+    line-height: 60px;
+    
 }
 nav a:hover {
-    background-color: #fff;
-    color: black;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
 }
 
 nav a {
